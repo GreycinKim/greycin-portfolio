@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --white: #ffffff;
+  /* Brand palette (from provided swatches) */
+  --accent: #005599;        /* Pantone 647C */
+  --accent2: #13b5ea;       /* Pantone 298C */
+  --text: #000000;          /* Pantone BlackC */
+  --paper: #e7e7e8;         /* Pantone Cool Gray2 */
+  --off-white: #ffffff;
+  --border: #c9cacc;        /* Pantone Cool Gray4 */
+  --border-light: #e7e7e8;  /* Cool Gray2 */
+  --muted: #4b5563;         /* neutral slate for readability */
+  --faint: #9ca3af;
+
+  /* Derived tints */
+  --accent-light: #e6f2fa;
+  --accent2-light: #e7f8fe;
+  --gold: #b08d4a;
+  --gold-light: #f5edd8;
+  --nav-h: 68px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: var(--white);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Scroll animation parity with template */
+.fade-up {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
